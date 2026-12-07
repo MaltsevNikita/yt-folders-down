@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Скачанное и недокачанное yt-dlp
+downloads/
+*.part
+*.ytdl
+*.temp
+
+# Cookies и логи — не выкладываем
+cookies.txt
+*.log
+
+# Система и редакторы
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
